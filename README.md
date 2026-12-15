@@ -41,7 +41,7 @@ I am passionate about programming, problem-solving, artificial intelligence, and
 using namespace std;
 
 int main() {
-    cout << "Developer: Muhammad Usman" << endl;
+    cout << "Developer: Zaid Ahmad" << endl;
     cout << "University: FAST-NUCES" << endl;
     cout << "Field: Software Engineering" << endl;
     cout << "Passion: Code, Create, Innovate" << endl;
