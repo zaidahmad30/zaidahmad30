@@ -1,19 +1,19 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D19,50:5227CC,100:00D9FF&height=230&section=header&text=Muhammad%20Usman&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineering%20Student%20%7C%20FAST-NUCES&descAlignY=58&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D19,50:5227CC,100:00D9FF&height=230&section=header&text=Zaid%20Ahmad&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineering%20Student%20%7C%20FAST-NUCES&descAlignY=58&descSize=18"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+Digital+World!;Software+Engineering+Student;C%2B%2B+Programmer;AI+and+Technology+Enthusiast;Building+Ideas+Through+Code" alt="Typing animation"/>
 
 <br>
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+<a href="https://www.linkedin.com/in/zaidahmad30/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/zaidahmad30">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=7C3AED&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=zaidahmad30&label=Profile%20Views&color=7C3AED&style=for-the-badge"/>
 
 </div>
 
@@ -75,7 +75,7 @@ This space showcases my programming projects, university coursework, experiments
 
 Explore my repositories to discover what I am building and learning.
 
-[Explore My Projects](https://github.com/YOUR_USERNAME?tab=repositories)
+[Explore My Projects](https://github.com/zaidahmad30?tab=repositories)
 
 ---
 
@@ -83,10 +83,10 @@ Explore my repositories to discover what I am building and learning.
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=zaidahmad30&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaidahmad30&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=zaidahmadd30&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -114,7 +114,7 @@ Explore my repositories to discover what I am building and learning.
 
 ## 📈 Contribution Activity
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=zaidahmad30&theme=tokyo-night&hide_border=true"/>
 
 ---
 
@@ -122,7 +122,7 @@ Explore my repositories to discover what I am building and learning.
 
 I am always interested in learning from fellow developers, collaborating on meaningful projects, and exploring new opportunities.
 
-[LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/) | [GitHub](https://github.com/YOUR_USERNAME)
+[LinkedIn](https://www.linkedin.com/in/zaidahmad3064/) | [GitHub](https://github.com/zaidahmad30)
 
 <div align="center">
 
